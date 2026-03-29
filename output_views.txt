@@ -1,0 +1,5 @@
+Testing Shop Index: 21314 bytes - OK!
+Testing Landing Page: ERROR: Target class [App\Http\Controllers\Frontend\LandingController] does not exist.
+C:\laragon\www\annur\larkon-laravel-ecommerce-management-admin-2024-11-20-10-00-15-utc\Larkon_Laravel\Larkon\vendor\laravel\framework\src\Illuminate\Container\Container.php:940
+Testing Article Index: ERROR: Target class [App\Http\Controllers\Frontend\ArticleController] does not exist.
+C:\laragon\www\annur\larkon-laravel-ecommerce-management-admin-2024-11-20-10-00-15-utc\Larkon_Laravel\Larkon\vendor\laravel\framework\src\Illuminate\Container\Container.php:940
